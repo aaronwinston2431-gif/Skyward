@@ -1,0 +1,10 @@
+﻿item,location,origin,third_party_asset,license_record,attribution
+角色、盔甲、披肩和剑,01_project/Skyward.blend,本单程序建模，骨架和蒙皮为本件制作,无,Rights.md,无需署名
+建筑、地砖、旗幡、火盆、烛台、云气,01_project/Skyward.blend,本单建模与程序材质,无,Rights.md,无需署名
+角色动作、灯光、相机和绑定,01_project/Skyward.blend,本件关键帧、IK、约束与形态键,无,Rights.md,无需署名
+技能几何、材质和合成,01_project/Skyward.blend,原生驱动与节点，见 effects.csv,无,Rights.md,无需署名
+额外模型、贴图、字体、HDRI 和音轨,无,未引入,无,无第三方创作资产,不适用
+渲染图、剪辑、成片和预览,04_render / 05_edit / 07_output / 08_preview,同一主工程衍生画面,无,Rights.md,无需署名
+交接文档、参数表与可选核对脚本,01_project / 02_assets / 03_cache / 08_preview,为本件生成的文档、采样与辅助脚本,无,Rights.md,无需署名
+Blender 4.5.18 LTS,工具，未随包分发,建模、绑定、渲染及剪辑,非创作素材,https://www.blender.org/about/license/,遵循工具自身许可
+FFmpeg 7.1,工具，未随包分发,成片编码、回读与联系表生成,非创作素材,https://ffmpeg.org/legal.html,遵循工具自身许可

@@ -1,0 +1,6 @@
+﻿shot,start,end,proof,frames,in_s,out_s_exclusive,duration_s,camera,name,action,sequence,screening
+S01,1,36,18,36,0.0,1.5,1.5,CAM.S01,垂剑,高窗、低垂剑尖与地面纹样。镜头靠近骑士。,04_render/S01/,08_preview/S01/S01.mp4
+S02,37,72,54,36,1.5,3.0,1.5,CAM.S02,聚力,双手锁住剑柄，屈膝收肩，左脚迈出。,04_render/S02/,08_preview/S02/S02.mp4
+S03,73,144,109,72,3.0,6.0,3.0,CAM.S03,接锋,侧面长镜头。举剑踏稳，云隙发亮，光束下落在剑尖汇聚，地砖随后响应。,04_render/S03/,08_preview/S03/S03.mp4
+S04,145,192,168,48,6.0,8.0,2.0,CAM.S04,回响,斜俯环绕，两次波纹和碎光散开，肩披回摆。,04_render/S04/,08_preview/S04/S04.mp4
+S05,193,240,216,48,8.0,10.0,2.0,CAM.S05,收剑,光柱逐渐收窄，回到骑士近景。,04_render/S05/,08_preview/S05/S05.mp4

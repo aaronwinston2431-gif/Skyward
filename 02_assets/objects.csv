@@ -1,0 +1,148 @@
+﻿object,type,collection,parent,bone,materials,modifiers
+Ambulatory · recessed flagstones,MESH,04A · Inlaid floor   |   镶嵌地坪,,,04.01 · Slate 01 | 04.01 · Slate 02 | 04.01 · Slate 03 | 04.01 · Slate 04 | 04.02 · Smooth sill | 04.01 · Slate 00,02 · Turned edge
+Arm · lames.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.11 · Arming doublet | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.03 · Moon steel,01 · Skin
+Arm · lames.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.11 · Arming doublet | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.03 · Moon steel,01 · Skin
+Blade · star line,MESH,03 · Meridian   |   经星重剑,RIG.Sword,,01.17 · Eye | Arctic,
+Blade · traceries,MESH,03 · Meridian   |   经星重剑,RIG.Sword,,01.07 · Forged highlight | 01.06 · Gilt brass,
+Blade.Steel,MESH,03 · Meridian   |   经星重剑,RIG.Sword,,01.04 · Polished bevel | 01.03 · Moon steel | 01.09 · Peacock lacquer | 01.05 · Salt enamel | 01.06 · Gilt brass,
+Brocade · 00,MESH,04B · Arcades   |   拱廊与高窗,,,04.15 · Aubergine weave | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 02,MESH,04B · Arcades   |   拱廊与高窗,,,04.16 · Midnight brocade | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 04,MESH,04B · Arcades   |   拱廊与高窗,,,04.15 · Aubergine weave | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 06,MESH,04B · Arcades   |   拱廊与高窗,,,04.15 · Aubergine weave | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 07,MESH,04B · Arcades   |   拱廊与高窗,,,04.16 · Midnight brocade | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 08,MESH,04B · Arcades   |   拱廊与高窗,,,04.15 · Aubergine weave | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 10,MESH,04B · Arcades   |   拱廊与高窗,,,04.15 · Aubergine weave | 04.17 · Saffron thread | 04.07 · Aged leaf,
+Brocade · 11,MESH,04B · Arcades   |   拱廊与高窗,,,04.16 · Midnight brocade | 04.17 · Saffron thread | 04.07 · Aged leaf,
+CAM.S01,CAMERA,07 · Camera originals   |   分镜,,,,
+CAM.S02,CAMERA,07 · Camera originals   |   分镜,,,,
+CAM.S03,CAMERA,07 · Camera originals   |   分镜,,,,
+CAM.S04,CAMERA,07 · Camera originals   |   分镜,,,,
+CAM.S05,CAMERA,07 · Camera originals   |   分镜,,,,
+CTRL.Skill,EMPTY,01 · Direction   |   控制与挂点,,,,
+CTRL.Sword,EMPTY,01 · Direction   |   控制与挂点,,,,
+Cantor · sun helm,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.08 · Recessed bronze | 01.02 · Black-blue iron | 01.12 · Visor recess | 01.01 · Ocean temper | 01.03 · Moon steel | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.17 · Eye | Arctic | 01.18 · Ember | 01.05 · Salt enamel | 01.19 · Faceted tourmaline,01 · Skin | 02 · Turned edge
+Carapace · moon cuirass,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.02 · Black-blue iron | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.03 · Moon steel | 01.05 · Salt enamel | 01.07 · Forged highlight,01 · Skin
+Clerestory · blue air,MESH,04C · Oculus   |   天窗与云层,,,04.20 · Window dust,
+Clustered pillar · 00,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 01,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 02,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 03,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 04,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 05,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 06,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 07,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 08,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 09,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 10,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 11,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Clustered pillar · 12,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 4 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.04 · Blue limestone | 04.05 · Piers 1 | 04.05 · Piers 0 | 04.05 · Piers 3,
+Crest · kingfisher,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.14 · Deep marine velvet | 01.09 · Peacock lacquer | 01.01 · Ocean temper,01 · Skin
+Doublet · stretch,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.11 · Arming doublet,01 · Skin
+FX.Aperture,MESH,05A · Light   |   高空与剑锋,SOCKET.Rift,,05.01 · Aperture | daybreak | 05.07 · Filament | bloom,GN.01 · Sky slit
+FX.Contact,MESH,05A · Light   |   高空与剑锋,SOCKET.Zenith,,05.09 · Star | hit | 05.01 · Aperture | daybreak | 05.07 · Filament | bloom | 05.08 · Silver scatter,GN.05 · Blade contact
+FX.ContactEcho,MESH,05A · Light   |   高空与剑锋,SOCKET.Zenith,,05.14 · Echo | saffron | 05.15 · Echo | polar,GN.06 · First resonance
+FX.Core,MESH,05A · Light   |   高空与剑锋,SOCKET.Rift,,05.02 · Shaft | core,GN.02 · Measured descent
+FX.Ground,MESH,05B · Echo   |   侧束与落光,SOCKET.Ground,,05.20 · Amber seams | 05.21 · Arctic seams | 05.22 · Inlaid particles,GN.08 · Tile arrival
+FX.Haze,MESH,05A · Light   |   高空与剑锋,SOCKET.Rift,,05.04 · Shaft | soft mist | 05.08 · Silver scatter | 05.05 · Shaft | violet fringe | 05.03 · Shaft | cyan fringe,GN.03 · Layered air
+FX.Mantle,MESH,05B · Echo   |   侧束与落光,SOCKET.Zenith,,05.11 · Mantle | blue rim | 05.13 · Mantle | midnight | 05.10 · Mantle | gold rim | 05.12 · Mantle | flax,GN.07 · Embrace the armour
+FX.Pulse,MESH,05B · Echo   |   侧束与落光,SOCKET.Ground,,05.24 · FX.Pulse / line | 05.25 · FX.Pulse / glow,GN.09 · Echo front
+FX.PulseII,MESH,05B · Echo   |   侧束与落光,SOCKET.Ground,,05.24 · FX.PulseII / line | 05.25 · FX.PulseII / glow,GN.10 · Echo front
+FX.Quills,MESH,05A · Light   |   高空与剑锋,SOCKET.Rift,,05.07 · Filament | bloom | 05.06 · Filament | flare,GN.04 · Solar corona
+FX.Shards,MESH,05C · Fragments   |   碎光,SOCKET.Ground,,,GN.11 · Lifting sparks
+FX.ShardsBlue,MESH,05C · Fragments   |   碎光,SOCKET.Ground,,,GN.12 · Lifting sparks
+FX.ShardsSky,MESH,05C · Fragments   |   碎光,SOCKET.Zenith,,,GN.13 · Falling splinters
+Filigree · L,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.06 · Gilt brass | 01.07 · Forged highlight | 01.08 · Recessed bronze,01 · Skin
+Filigree · R,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.06 · Gilt brass | 01.07 · Forged highlight | 01.08 · Recessed bronze,01 · Skin
+Floor · black mortar,MESH,04A · Inlaid floor   |   镶嵌地坪,,,04.03 · Sunken binder,
+Floor · cut radial limestone,MESH,04A · Inlaid floor   |   镶嵌地坪,,,04.01 · Slate 04 | 04.01 · Slate 03 | 04.01 · Slate 01 | 04.01 · Slate 02 | 04.01 · Slate 00 | 04.02 · Smooth sill,02 · Turned edge
+Floor · meridian inlay,MESH,04A · Inlaid floor   |   镶嵌地坪,,,04.08 · Brass inlay | 04.07 · Aged leaf,
+Hand · articulated grip.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.01 · Ocean temper | 01.03 · Moon steel | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.05 · Salt enamel | 01.02 · Black-blue iron | 01.19 · Faceted tourmaline,01 · Skin
+Hand · articulated grip.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.01 · Ocean temper | 01.03 · Moon steel | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.05 · Salt enamel | 01.02 · Black-blue iron | 01.19 · Faceted tourmaline,01 · Skin
+Hilt · wrapped leather,MESH,03 · Meridian   |   经星重剑,RIG.Sword,,01.06 · Gilt brass | 01.07 · Forged highlight | 01.10 · Tanned leather | 01.08 · Recessed bronze,
+IK.Ankle.L,EMPTY,01 · Direction   |   控制与挂点,,,,
+IK.Ankle.R,EMPTY,01 · Direction   |   控制与挂点,,,,
+IK.Elbow.L,EMPTY,01 · Direction   |   控制与挂点,,,,
+IK.Elbow.R,EMPTY,01 · Direction   |   控制与挂点,,,,
+IK.Knee.L,EMPTY,01 · Direction   |   控制与挂点,,,,
+IK.Knee.R,EMPTY,01 · Direction   |   控制与挂点,,,,
+L.01 · High amber,LIGHT,06 · Lighting   |   光照,,,,
+L.02 · North portal,LIGHT,06 · Lighting   |   光照,,,,
+L.03 · Thread of sun,LIGHT,06 · Lighting   |   光照,,,,
+L.04 · High blue,LIGHT,06 · Lighting   |   光照,,,,
+L.05 · Silk bounce,LIGHT,06 · Lighting   |   光照,,,,
+L.11 · Corona,LIGHT,05 · Descent   |   技能特效,SOCKET.Zenith,,,
+L.12 · Visor,LIGHT,05 · Descent   |   技能特效,SOCKET.Zenith,,,
+L.13 · Reflected stone,LIGHT,05 · Descent   |   技能特效,SOCKET.Ground,,,
+L.14 · Cold return,LIGHT,05 · Descent   |   技能特效,SOCKET.Ground,,,
+Lancet · 00,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 01,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 02,MESH,04B · Arcades   |   拱廊与高窗,,,04.02 · Smooth sill | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 1 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.05 · Piers 4 | 04.11 · Glass 06 | 04.11 · Glass 07,
+Lancet · 03,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 04,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 05,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 06,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 07,MESH,04B · Arcades   |   拱廊与高窗,,,04.02 · Smooth sill | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 1 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.05 · Piers 4 | 04.11 · Glass 06 | 04.11 · Glass 07,
+Lancet · 08,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 09,MESH,04B · Arcades   |   拱廊与高窗,,,04.02 · Smooth sill | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 1 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.05 · Piers 4 | 04.11 · Glass 06 | 04.11 · Glass 07,
+Lancet · 10,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 11,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 32,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 33,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 34,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 35,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 36,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 37,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Lancet · 38,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.06 · Portico shadow | 04.05 · Piers 0 | 04.05 · Piers 2 | 04.10 · Lead cames | 04.07 · Aged leaf | 04.04 · Blue limestone | 04.05 · Piers 3 | 04.02 · Smooth sill | 04.05 · Piers 4 | 04.11 · Glass 01 | 04.11 · Glass 02 | 04.11 · Glass 03 | 04.11 · Glass 04 | 04.11 · Glass 00,
+Mantle plate · wing.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.07 · Forged highlight | 01.03 · Moon steel | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.05 · Salt enamel | 01.09 · Peacock lacquer | 01.02 · Black-blue iron | 01.19 · Faceted tourmaline | 01.18 · Ember,01 · Skin
+Mantle plate · wing.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.07 · Forged highlight | 01.03 · Moon steel | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.05 · Salt enamel | 01.09 · Peacock lacquer | 01.02 · Black-blue iron | 01.19 · Faceted tourmaline | 01.18 · Ember,01 · Skin
+OPTIC.Focus,EMPTY,07 · Camera originals   |   分镜,,,,
+Orbit · belt,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.02 · Black-blue iron | 01.08 · Recessed bronze | 01.06 · Gilt brass | 01.10 · Tanned leather | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.19 · Faceted tourmaline,01 · Skin | 02 · Turned edge
+Outer ambulatory,MESH,04B · Arcades   |   拱廊与高窗,,,04.06 · Portico shadow,
+Pallium · clasped collar,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.13 · Linen twill | 01.15 · Silk thread | 01.06 · Gilt brass | 01.02 · Black-blue iron | 01.07 · Forged highlight | 01.19 · Faceted tourmaline,01 · Skin
+Pectoral · astrolabe,MESH,02A · Cuirass   |   胸甲与冠盔,RIG.Cantor,,01.06 · Gilt brass | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.09 · Peacock lacquer | 01.02 · Black-blue iron | 01.19 · Faceted tourmaline | 01.08 · Recessed bronze | 01.03 · Moon steel | 01.11 · Arming doublet,01 · Skin
+Poleyn · greave.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.02 · Black-blue iron | 01.03 · Moon steel | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.19 · Faceted tourmaline | 01.08 · Recessed bronze | 01.05 · Salt enamel | 01.01 · Ocean temper,01 · Skin
+Poleyn · greave.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.02 · Black-blue iron | 01.03 · Moon steel | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.19 · Faceted tourmaline | 01.08 · Recessed bronze | 01.05 · Salt enamel | 01.01 · Ocean temper,01 · Skin
+RIG.Cantor,ARMATURE,02 · Cantor   |   圣骑士,,,,
+RIG.Sword,EMPTY,03 · Meridian   |   经星重剑,,,,
+SOCKET.Grip.L,EMPTY,01 · Direction   |   控制与挂点,RIG.Sword,,,
+SOCKET.Grip.R,EMPTY,01 · Direction   |   控制与挂点,RIG.Sword,,,
+SOCKET.Ground,EMPTY,01 · Direction   |   控制与挂点,,,,
+SOCKET.Rift,EMPTY,01 · Direction   |   控制与挂点,,,,
+SOCKET.Tip,EMPTY,01 · Direction   |   控制与挂点,RIG.Sword,,,
+SOCKET.Wrist.L,EMPTY,01 · Direction   |   控制与挂点,SOCKET.Grip.L,,,
+SOCKET.Wrist.R,EMPTY,01 · Direction   |   控制与挂点,SOCKET.Grip.R,,,
+SOCKET.Zenith,EMPTY,01 · Direction   |   控制与挂点,,,,
+Sabatons · star toe.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.03 · Moon steel | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.07 · Forged highlight,01 · Skin
+Sabatons · star toe.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.03 · Moon steel | 01.06 · Gilt brass | 01.01 · Ocean temper | 01.07 · Forged highlight,01 · Skin
+Sky · folded cirrus,MESH,04C · Oculus   |   天窗与云层,SOCKET.Rift,,05.18 · Cloud edge | 05.19 · Sunrise mist,
+Sky · suspended orrery,MESH,04C · Oculus   |   天窗与云层,SOCKET.Rift,,04.07 · Aged leaf | 01.07 · Forged highlight | 04.05 · Piers 4,
+Sole.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.02 · Black-blue iron | 01.06 · Gilt brass,01 · Skin
+Sole.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.10 · Tanned leather | 01.02 · Black-blue iron | 01.06 · Gilt brass,01 · Skin
+Surcoat · split.L,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.15 · Silk thread | 01.14 · Deep marine velvet | 01.07 · Forged highlight,01 · Skin
+Surcoat · split.R,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.15 · Silk thread | 01.14 · Deep marine velvet | 01.07 · Forged highlight,01 · Skin
+Tasset · sun scales.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.11 · Arming doublet | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.06 · Gilt brass | 01.03 · Moon steel | 01.05 · Salt enamel,01 · Skin
+Tasset · sun scales.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.11 · Arming doublet | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.06 · Gilt brass | 01.03 · Moon steel | 01.05 · Salt enamel,01 · Skin
+Vambrace · fluted.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.02 · Black-blue iron | 01.06 · Gilt brass | 01.11 · Arming doublet | 01.08 · Recessed bronze | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.05 · Salt enamel | 01.09 · Peacock lacquer | 01.18 · Ember,01 · Skin
+Vambrace · fluted.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.02 · Black-blue iron | 01.06 · Gilt brass | 01.11 · Arming doublet | 01.08 · Recessed bronze | 01.07 · Forged highlight | 01.01 · Ocean temper | 01.05 · Salt enamel | 01.09 · Peacock lacquer | 01.18 · Ember,01 · Skin
+Veil · dawn linen,MESH,02C · Woven mantle   |   肩披与软甲,RIG.Cantor,,01.15 · Silk thread | 01.14 · Deep marine velvet | 01.13 · Linen twill,01 · Skin | 02 · Silk smooth
+Votives · halo 01,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 03,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 04,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 05,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 06,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 08,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 09,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 11,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · halo 12,MESH,04B · Arcades   |   拱廊与高窗,,,04.19 · Warm wick aura,
+Votives · lamp 01,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 03,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 04,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 05,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 06,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 08,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 09,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 11,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Votives · lamp 12,MESH,04B · Arcades   |   拱廊与高窗,,,04.05 · Piers 1 | 04.07 · Aged leaf | 04.05 · Piers 2 | 04.06 · Portico shadow | 04.18 · Votive flame | 04.05 · Piers 4,
+Ward · doubled flight,MESH,03 · Meridian   |   经星重剑,RIG.Sword,,01.06 · Gilt brass | 01.01 · Ocean temper | 01.07 · Forged highlight | 01.02 · Black-blue iron | 01.18 · Ember | 01.09 · Peacock lacquer | 01.04 · Polished bevel | 01.08 · Recessed bronze | 01.19 · Faceted tourmaline,02 · Turned edge
+Wrist · metacarpal.L,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.01 · Ocean temper | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.08 · Recessed bronze,01 · Skin
+Wrist · metacarpal.R,MESH,02B · Embossed plates   |   臂甲与护腿,RIG.Cantor,,01.01 · Ocean temper | 01.06 · Gilt brass | 01.07 · Forged highlight | 01.08 · Recessed bronze,01 · Skin

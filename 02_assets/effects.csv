@@ -1,0 +1,14 @@
+﻿object,node_group,inputs,nodes,links
+FX.Aperture,GN.01 · Sky slit,Geometry / Live / Radius / Height / Aspect,6,10
+FX.Contact,GN.05 · Blade contact,Geometry / Live / Radius / Height / Aspect,6,10
+FX.ContactEcho,GN.06 · First resonance,Geometry / Live / Radius / Height / Aspect,6,10
+FX.Core,GN.02 · Measured descent,Geometry / Live / Reach / Width,8,11
+FX.Ground,GN.08 · Tile arrival,Geometry / Live / Front,6,7
+FX.Haze,GN.03 · Layered air,Geometry / Live / Reach / Width,8,11
+FX.Mantle,GN.07 · Embrace the armour,Geometry / Live / Front,6,7
+FX.Pulse,GN.09 · Echo front,Geometry / Live / Radius / Height / Aspect,6,10
+FX.PulseII,GN.10 · Echo front,Geometry / Live / Radius / Height / Aspect,6,10
+FX.Quills,GN.04 · Solar corona,Geometry / Live / Reach / Width,8,11
+FX.Shards,GN.11 · Lifting sparks,Geometry / Live / Elapsed,32,43
+FX.ShardsBlue,GN.12 · Lifting sparks,Geometry / Live / Elapsed,32,43
+FX.ShardsSky,GN.13 · Falling splinters,Geometry / Live / Elapsed,32,43
